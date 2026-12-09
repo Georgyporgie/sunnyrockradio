@@ -421,16 +421,19 @@ filter:opacity(75%);
 
 
 .info {
- font-family: Candara;background : linear-gradient(90deg,#00CCFF,#66CCFF); color: white; 
-border-radius: 5px; z-index: -500; width: 51px; height: 34px; font-size: 17px; display:block; margin: auto auto auto auto; z-index:-400;
+ 
+background: linear-gradient(90deg, #FF5F6D, #FFC371);
+color: white;
+border: 1px solid #FFD699;
+box-shadow: 0 0 10px rgba(255,140,0,0.4);
 
 
 
 
+ z-index: -500; width: 51px; height: 34px; font-size: 17px; display:block; margin: auto auto auto auto; z-index:-300;
 
 
 }
-
 .info:hover {
   background: white; color:black;
 }

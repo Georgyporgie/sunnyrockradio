@@ -625,12 +625,6 @@ let track_list = [
      path: "https://dancemusic09.netlify.app/09 Eclipse.mp3"
 },
 
-{
-     name: "Welcome",
-    artist: "Play Sunny Danceradio",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Let op.mp3",
-  },
 
 
 
@@ -1413,7 +1407,7 @@ let track_list = [
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/02 Chloroform [-].mp3",
    isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1429,7 +1423,7 @@ let track_list = [
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/02 Trains.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+    loudnessValue: 0.30
 },
 
 
@@ -1443,7 +1437,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/03 Lips of Ashes.mp3",
 isLoud: true,          
-    loudnessValue: 0.40
+    loudnessValue: 0.30
 },
 
 
@@ -1457,7 +1451,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/03 Strip the Soul [-][Video Edit].mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1470,7 +1464,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/04 The Sound of Muzak.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+    loudnessValue: 0.30
 },
 
 
@@ -1481,7 +1475,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/06 The Enchanter.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1493,7 +1487,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/06 The Enchanter.mp3",
 isLoud: true,          
-    loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1522,7 +1516,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/07 Takamba.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1536,7 +1530,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/07 Prodigal.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1547,7 +1541,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/08 3.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 
@@ -1557,7 +1551,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/08 Dancing in Heaven.mp3",
 isLoud: true,          
-    loudnessValue: 0.40
+    loudnessValue: 0.30
 },
 
 
@@ -1567,7 +1561,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/09 Somebody Knocking.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1579,7 +1573,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/09 The Creator Has a Mastertape.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 
@@ -1590,7 +1584,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/10 Heartattack in a Lay By.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1601,7 +1595,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/10 Let the Four Winds Blow.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 
@@ -1612,7 +1606,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/11 Mighty Rearranger.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 
@@ -1623,7 +1617,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/11 Strip the Soul.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 
@@ -1636,7 +1630,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/12 Brother Ray.mp3",
 isLoud: true,          
-   loudnessValue: 0.40
+   loudnessValue: 0.30
 },
 
 {
@@ -1645,7 +1639,7 @@ isLoud: true,
     image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
     path: "https://sunnyrockradio.com/12 Collapse the Light into Earth.mp3",
 isLoud: true,          
-  loudnessValue: 0.40
+  loudnessValue: 0.30
 },
 
 
@@ -1672,13 +1666,6 @@ isLoud: true,
 
 
 
-{
-     name: "Welcome",
-    artist: "Play Sunny Danceradio",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Let op.mp3",
-  },
-
 
 
 
@@ -1697,14 +1684,6 @@ isLoud: true,
 
 
 
-
-
-{
-     name: "Welcome!",
-    artist: "Listen Live Sunny Rockradio",
-    image: "https://i.ibb.co/z6h40FW/saturday-night-fever-1977.png",
-    path: "muziek/jingles/Let op.mp3",
-  },
 
 
 
@@ -1777,14 +1756,6 @@ isLoud: true,
 
 
 
-{
-    name: " Lust For Life (live)",
-    artist: "Iggy Pop",
-    image: "https://i.ibb.co/mSjxv4r/Rock-radio.png",
-    path: "muziek/muziek01/Iggy Pop - Lust for live (live).mp3",
-     isLoud: true,          
-  loudnessValue: 0.52
-},
 
 
 
@@ -2122,9 +2093,9 @@ wednesday: {
 
     saturday: {
       "morning": "images/saturday-morning.jpg",
-      "f-afternoon": "images/latest Dance hits2.jpg",
-      "f-evening": "images/jazzy05.jpg",
-      "f-evening-late": "images/saturday-evening.jpg",
+      "afternoon": "images/sunnyradioca.png",
+      "evening": "images/jazzy05.jpg",
+      "evening-late": "images/saturday-evening.jpg",
     "ministry": "images/Ministry-of-Sound-Logo.jpg"
 
 },
@@ -2807,9 +2778,9 @@ function renderLiveLog(currentTrack) {
   <div id="on-air-banner">ON AIR </div>
   <br><br>
 
-  <span style="color:goldenrod;">${stripAllParentheses(currentTrack.name)}</span>
+  <span style="color:#FFC857;">${stripAllParentheses(currentTrack.name)}</span>
   <span style="color:#FF2A2A;"> by </span>
-  <span style="color:goldenrod;">${stripAllParentheses(currentTrack.artist)}</span>
+  <span style="color:#FFC857;">${stripAllParentheses(currentTrack.artist)}</span>
 
   ${formatBadge(currentTrack)}
   ${formatMood(currentTrack)}

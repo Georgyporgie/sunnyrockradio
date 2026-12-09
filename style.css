@@ -127,11 +127,12 @@ color: #030101;
 /* Change the opacity when mouse is hovered */
 .seek_slider:hover,
 .volume_slider:hover {
-  opacity: 1.0;
+  opacity: 1.0; 
 }
  
 .seek_slider {
-  width: 60%;color: #060000; 
+  width: 60%;color: #060000; pointer-events: none;
+
 }
  
 .volume_slider {
@@ -440,8 +441,19 @@ border-radius: 5px;
 z-index: -100;
 }
 
-.inch  {
-color: #FF0000; z-index: 0;font-family: Arial ,Helvetica,sans-serif; background-color: #99CCFF;padding: 15px 15px 15px 15px; text-align: center; font-size: 25px; font-weight: bold; border: solid 1px #FF0000;
+.inch {
+  color: #C62828;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(45deg,#001F8B,#0033FF,#001970);
+  padding: 15px;
+  font-size: 25px;
+  font-weight: 900;
+  border: 1px solid #C62828;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 6px rgba(198,40,40,.35);
 }
 
 
@@ -555,8 +567,11 @@ font-size: 14px; border-radius: 20px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
   transition: all 0.3s ease;
   z-index: 0; text-align:center;
-  color: #E53935;
-  background: linear-gradient(45deg,#0033FF,#006666,#003399);
+  color: #C62828;
+  background: linear-gradient(45deg,#001F8B,#0033FF,#001970);
+
+  text-shadow: 0 0 6px rgba(198,40,40,.35);
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
 }
 
 
@@ -680,8 +695,19 @@ animation: blinker 0.5s step-start infinite;
 text-align: center; animation: blinker 3s step-start infinite; font-style: bold;
   }
 
-#time  {
-color: black; z-index: 0; text-align: center;  background-color:  #99CCFF;padding: 15px 15px 15px 15px;font-size: 25px; font-weight: bold; border: solid 1px #FF0000; 
+#time {
+  color: #C62828;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(45deg,#001F8B,#0033FF,#001970);
+  padding: 15px;
+  font-size: 25px;
+  font-weight: 900;
+  border: 1px solid #C62828;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 6px rgba(198,40,40,.35);
 }
 
 
@@ -1099,7 +1125,7 @@ background: #FF2A2A;
   letter-spacing: 1px;
   animation: pulse 1.4s infinite ease-in-out;
   box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
-z-index:-200;
+z-index:1;
   /* Lightbulb glow */
   color: #fff8cc; /* warm lightbulb white-yellow */
   text-shadow:
@@ -1275,16 +1301,7 @@ z-index: 200;
 @keyframes spin1 { from { rotate: 0deg; } to { rotate: 360deg; } }
 @keyframes spin2 { from { rotate: 0deg; } to { rotate: -360deg; } }
 
-/* --- ICON --- */
-.icon span {
-  font-size: 32px;
-  color: #ff0000;
-  transition:
-    transform .45s cubic-bezier(.25,1.5,.35,1),
-    opacity .25s ease,
-    color .3s ease;
-  display: inline-block;
-}
+
 
 
 .vinyl-icon {
@@ -1321,7 +1338,7 @@ z-index: 200;
 /* --- ICON --- */
 .icon span {
   font-size: 32px;
-  color: #ff0000;
+    color: #E53935;
   transition:
     transform .45s cubic-bezier(.25,1.5,.35,1),
     opacity .25s ease,
