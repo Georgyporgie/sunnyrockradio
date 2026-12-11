@@ -252,9 +252,15 @@ border: solid 5px #674833 ;
 background-color: black;
 }
 
-#rock   {    width: 145px;  height: 145px;filter: brightness(100%) saturate(100%) contrast(105%) opacity(75%); transform: rotate(-1deg); z-index: 200;  border-radius:5px; margin: auto auto auto auto; display: block;
-animation: blinker 1s step-start infinite;border: solid 5px #674833 ; background-color: black;
+#rock   {    width: 145px;  height: 145px;filter: brightness(100%) saturate(100%) contrast(105%) opacity(75%); transform: rotate(-1deg); z-index: 200;  border-radius:5px; margin: auto auto auto auto; display: block;border: solid 5px #674833 ; background-color: black;
+animation: blinker 1s step-start infinite;
+}
 
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
 }
 
 
