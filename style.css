@@ -453,7 +453,7 @@ z-index: -100;
   border-radius: 5px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  text-shadow: 0 0 6px rgba(198,40,40,.35);
+  text-shadow: 0 0 6px rgba(198,40,40,.35); 
 }
 
 
@@ -1079,7 +1079,8 @@ p  {  font-size: 25px; color: black; font-family: Arial ,Helvetica,sans-serif; t
 }
 
 .inca  {
-color: crimson; z-index: 200;
+color: crimson; z-index: 200;  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 
